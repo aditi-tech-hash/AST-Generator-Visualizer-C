@@ -1,0 +1,13 @@
+digraph AST {
+  rankdir=TB;
+  node [shape=circle];
+  node0 [label="+"];
+  node1 [label="*"];
+  node2 [label="a"];
+  node1 -> node2 [label="L"];
+  node3 [label="b"];
+  node1 -> node3 [label="R"];
+  node0 -> node1 [label="L"];
+  node4 [label="c"];
+  node0 -> node4 [label="R"];
+}

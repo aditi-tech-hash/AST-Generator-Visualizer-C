@@ -1,0 +1,79 @@
+PROJECT TITLE
+Abstract Syntax Tree (AST) Generator and Visualizer Using C
+
+1. INTRODUCTION
+An Abstract Syntax Tree (AST) is a tree representation of the important
+structure of a program or expression. It is used in compiler design.
+Operators are represented by internal nodes and operands are represented
+by leaf nodes.
+
+2. OBJECTIVE
+The objectives of this project are:
+- To understand expression parsing.
+- To generate an Abstract Syntax Tree.
+- To understand operator precedence.
+- To display the AST in the terminal.
+- To generate a Graphviz DOT file for visual representation.
+
+3. TECHNOLOGIES USED
+- Programming Language: C
+- Compiler: GCC
+- Editor: Visual Studio Code
+- Visualization: Graphviz
+
+4. WORKING
+The user enters an arithmetic expression. The program parses the
+expression using recursive-descent parsing.
+
+parseExpression() handles + and -.
+parseTerm() handles * and /.
+parseOperand() handles variables, numbers and brackets.
+
+Because parseTerm() is called before addition/subtraction, multiplication
+and division get higher precedence.
+
+5. EXAMPLE
+Input:
+a+b*c
+
+Generated AST:
+
+       +
+      / \
+     a   *
+        / \
+       b   c
+
+6. OUTPUT
+The program:
+- Shows the AST in the terminal.
+- Creates ast.dot.
+- Graphviz can convert ast.dot to ast.png.
+
+7. ADVANTAGES
+- Simple and easy to understand.
+- Demonstrates compiler parsing.
+- Shows operator precedence.
+- Produces a visual tree.
+- Written completely in C.
+
+8. LIMITATIONS
+- Supports a limited set of operators.
+- It does not parse a complete programming language.
+- Error handling is basic.
+
+9. FUTURE SCOPE
+The project can be extended to support:
+- assignment statements
+- if/else
+- loops
+- relational and logical operators
+- unary operators
+- complete expression grammars
+- GUI visualization
+
+10. CONCLUSION
+The project demonstrates how a compiler can convert an arithmetic
+expression into an Abstract Syntax Tree. It helps students understand
+parsing, operator precedence, tree construction and intermediate
+representation.
